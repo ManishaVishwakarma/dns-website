@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Products &amp; Solutions | D &amp; S Electric Works</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#0d1c2e",
+                        "on-background": "#181c1e",
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-on-surface": "#eef1f3",
+                        "tertiary-container": "#1a293c",
+                        "on-secondary-container": "#3f5882",
+                        "tertiary-fixed-dim": "#b8c8e0",
+                        "surface-bright": "#f7fafc",
+                        "surface-container-low": "#f1f4f6",
+                        "inverse-surface": "#2d3133",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary-fixed": "#00174a",
+                        "on-primary-container": "#758dd5",
+                        "secondary": "#455f88",
+                        "tertiary": "#051426",
+                        "surface-dim": "#d7dadc",
+                        "background": "#f7fafc",
+                        "on-primary-fixed-variant": "#2a4386",
+                        "inverse-primary": "#b3c5ff",
+                        "surface-tint": "#435b9f",
+                        "surface": "#f7fafc",
+                        "surface-container": "#ebeef0",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#181c1e",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#39485c",
+                        "on-secondary-fixed": "#001b3c",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "on-secondary-fixed-variant": "#2d476f",
+                        "primary-container": "#002366",
+                        "secondary-fixed-dim": "#adc7f7",
+                        "outline": "#757682",
+                        "on-surface-variant": "#444650",
+                        "primary-fixed-dim": "#b3c5ff",
+                        "tertiary-fixed": "#d4e4fc",
+                        "secondary-container": "#b6d0ff",
+                        "on-tertiary-container": "#8190a7",
+                        "surface-container-high": "#e5e9eb",
+                        "secondary-fixed": "#d6e3ff",
+                        "primary": "#00113a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#c5c6d2"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3, .font-headline { font-family: 'Space Grotesk', sans-serif; }
+        .gmw-shadow { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
+        
+        /* Reveal Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .reveal-on-scroll {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+
+        /* Interaction styles */
+        .spec-row:hover { background-color: rgba(0, 17, 58, 0.03); }
+        .hover-lift { transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .hover-lift:hover { transform: translateY(-4px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,17,58,0.06)]">
+<div class="flex items-center justify-between px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white font-['Space_Grotesk'] uppercase">D &amp; S Electric Works</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Home</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-blue-900 dark:text-white border-b-2 border-blue-900 dark:border-blue-400 pb-1" href="#">Products</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Capabilities</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">About</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a class="hidden lg:flex items-center gap-1.5 px-4 py-2 border border-slate-200 dark:border-slate-800 rounded text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-blue-900 dark:hover:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-all active:scale-95" href="/portal-selection">
+<span class="material-symbols-outlined text-sm">login</span>
+        Portal
+      </a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-medium text-sm hover:opacity-90 transition-opacity active:scale-95">Request a Quote</button>
+</div>
+</div>
+<div class="h-px w-full bg-slate-100 dark:bg-slate-800"></div>
+</nav>
+<!-- Hero Section -->
+<header class="pt-32 pb-16 px-8 max-w-7xl mx-auto reveal-on-scroll">
+<div class="max-w-3xl">
+<h1 class="text-5xl font-bold tracking-tight text-primary mb-4 leading-tight">Precision Engineered Magnetic Solutions</h1>
+<p class="text-lg text-secondary leading-relaxed font-light">D &amp; S Electric Works provides world-class industrial electromagnets and custom magnetic systems. Our engineering-focused approach ensures technical superiority for research and industrial applications.</p>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 flex flex-col lg:flex-row gap-12 pb-24">
+<!-- Sidebar Navigation -->
+<aside class="hidden lg:flex flex-col w-64 h-fit sticky top-24 space-y-2 reveal-on-scroll">
+<div class="mb-6">
+<h3 class="text-lg font-bold text-primary font-headline">Product Catalog</h3>
+<p class="text-xs text-outline uppercase tracking-widest font-medium">Technical Specifications</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,17,58,0.06)]">
+<div class="flex items-center justify-between px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-blue-900 dark:text-white font-['Space_Grotesk'] uppercase">D &amp; S Electric Works</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Home</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-blue-900 dark:text-white border-b-2 border-blue-900 dark:border-blue-400 pb-1" href="#">Products</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Capabilities</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">About</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-blue-900 dark:hover:text-white transition-colors hover:bg-blue-50/50 dark:hover:bg-blue-900/20 active:scale-95 duration-150 ease-in-out px-2 py-1 rounded" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a class="hidden lg:flex items-center gap-1.5 px-4 py-2 border border-slate-200 dark:border-slate-800 rounded text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-blue-900 dark:hover:text-white hover:bg-blue-50/50 dark:hover:bg-blue-900/20 transition-all active:scale-95" href="/portal-selection">
+<span class="material-symbols-outlined text-sm">login</span>
+        Portal
+      </a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-medium text-sm hover:opacity-90 transition-opacity active:scale-95">Request a Quote</button>
+</div>
+</div>
+<div class="h-px w-full bg-slate-100 dark:bg-slate-800"></div>
+</nav>
+<div class="mt-8 pt-6 border-t border-outline-variant/20">
+<div class="bg-surface-container-low p-4 rounded">
+<p class="text-[10px] text-outline uppercase tracking-widest mb-2 font-bold">Engineering Support</p>
+<p class="text-xs text-secondary mb-4">Direct access to our magnetic design experts.</p>
+<button class="w-full text-center py-2 bg-primary text-on-primary font-bold text-[10px] uppercase tracking-widest rounded hover:opacity-90 transition-all">
+                        Consultation
+                    </button>
+</div>
+</div>
+</aside>
+<!-- Product Display Area -->
+<section class="flex-1 space-y-24">
+<!-- Category: Electromagnets -->
+<div class="scroll-mt-28 reveal-on-scroll delay-1" id="electromagnets">
+<div class="flex items-baseline justify-between mb-8 border-b border-outline-variant pb-4">
+<div class="flex items-baseline gap-4">
+<h2 class="text-3xl font-bold text-primary">Electromagnets</h2>
+<span class="text-outline text-sm font-mono uppercase">Category // EM-Series</span>
+</div>
+<a class="text-primary text-xs font-bold uppercase tracking-widest group flex items-center gap-2 hover:underline" href="#quote-form">
+                        Request Quote <span class="material-symbols-outlined text-xs transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+<!-- Product Card 1: Dipole -->
+<article class="bg-surface-container-lowest border border-outline-variant/10 rounded-lg overflow-hidden gmw-shadow group hover-lift">
+<div class="aspect-video relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" data-alt="Precision dipole electromagnet with copper coils" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmxCWyPYTz296vAURxUlPC6T5naWiSfq76hUIwAuCyDiopDuHy-iPb-c5nYWU1tWUkugxGAJyhfYrRvuMjq7yJLoken-aN-KZWrMOzQ9Bz7j12Ny1XB_z0Vzjb1FYfA4fkr67mFnuDWMftacesieHNv6jN3DXORgHfl34qivH2rR6AxAZJQ_WCRnGsEynLX0csCm79_t5f7Ww6bugR3EEwhvKbMvENFS_F2GL54iUKXEnmIMkQ35NZOhUV70aQm6qPo26H2UoYVY8t"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold text-primary mb-2">Dipole Magnets</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6">High-precision dipole configurations designed for uniform field generation and particle beam steering. Engineered for extreme flux density and thermal stability.</p>
+<div class="bg-surface-container-low p-4 rounded mb-6 transition-colors group-hover:bg-surface-container-high">
+<h4 class="text-[10px] font-bold text-primary uppercase tracking-widest mb-3">Specifications</h4>
+<div class="space-y-1 text-xs">
+<div class="flex justify-between border-b border-outline-variant/20 pb-1 spec-row px-1 transition-colors">
+<span class="text-outline">Field Strength</span>
+<span class="font-medium">Up to 2.5 Tesla</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/20 py-1 spec-row px-1 transition-colors">
+<span class="text-outline">Pole Gap</span>
+<span class="font-medium">20-150mm Adj.</span>
+</div>
+<div class="flex justify-between pt-1 spec-row px-1 transition-colors">
+<span class="text-outline">Uniformity</span>
+<span class="font-medium">&lt; 10^-4</span>
+</div>
+</div>
+</div>
+<ul class="mb-6 space-y-2">
+<li class="flex items-start gap-2 text-xs text-secondary"><span class="material-symbols-outlined text-sm text-primary">check_circle</span> Uniform magnetic field profiles</li>
+<li class="flex items-start gap-2 text-xs text-secondary"><span class="material-symbols-outlined text-sm text-primary">check_circle</span> Precision adjustable pole gaps</li>
+</ul>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity">Get a Quote</button>
+<button class="px-4 border border-outline text-primary py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:bg-surface-container-high transition-colors">Technical PDF</button>
+</div>
+</div>
+</article>
+<!-- Product Card 2: Quadrupole -->
+<article class="bg-surface-container-lowest border border-outline-variant/10 rounded-lg overflow-hidden gmw-shadow group hover-lift">
+<div class="aspect-video relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105" data-alt="Quadrupole magnet assembly for beam focusing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7p7qrrlN9XA73zXXQYlfvjILV91ELCA-UHHJWYO3nchpNh7M4EJxU7h5comQTJ42xoDWk5q3EwtEF77XlaJvSXC1o26aCmwK6zVdyXDRglWJjQJEP5MPlE9tOtEnTZOJAW60t9eUH0YlPl14zpcEhOySylSy9MmZ3MYxFCQ4G19k2SkMO_jn7-4ugZ06WAHaLsQOJQCob6KmyXZHNjLsGV7uxLBeJkjjz6ZOVr5b_2kdt0f2NHjUU8O86YfQcMfjrq1tw1Kg6ch8D"/>
+</div>
+<div class="p-8">
+<h3 class="text-xl font-bold text-primary mb-2">Quadrupole Magnets</h3>
+<p class="text-secondary text-sm leading-relaxed mb-6">Four-pole configurations delivering high linear gradient fields. Essential for beam focusing and convergence in accelerators and scientific instrumentation.</p>
+<div class="bg-surface-container-low p-4 rounded mb-6 transition-colors group-hover:bg-surface-container-high">
+<h4 class="text-[10px] font-bold text-primary uppercase tracking-widest mb-3">Specifications</h4>
+<div class="space-y-1 text-xs">
+<div class="flex justify-between border-b border-outline-variant/20 pb-1 spec-row px-1 transition-colors">
+<span class="text-outline">Gradient</span>
+<span class="font-medium">50 T/m</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/20 py-1 spec-row px-1 transition-colors">
+<span class="text-outline">Bore Dia.</span>
+<span class="font-medium">40-120mm</span>
+</div>
+<div class="flex justify-between pt-1 spec-row px-1 transition-colors">
+<span class="text-outline">Weight</span>
+<span class="font-medium">120-850kg</span>
+</div>
+</div>
+</div>
+<ul class="mb-6 space-y-2">
+<li class="flex items-start gap-2 text-xs text-secondary"><span class="material-symbols-outlined text-sm text-primary">check_circle</span> Superior linear gradient fields</li>
+<li class="flex items-start gap-2 text-xs text-secondary"><span class="material-symbols-outlined text-sm text-primary">check_circle</span> Optimized for high-resolution focusing</li>
+</ul>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-opacity">Get a Quote</button>
+<button class="px-4 border border-outline text-primary py-2.5 rounded text-xs font-bold uppercase tracking-wider hover:bg-surface-container-high transition-colors">Technical PDF</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Custom Magnets CTA -->
+<div class="bg-primary text-on-primary p-12 rounded-lg flex flex-col md:flex-row items-center gap-8 reveal-on-scroll delay-2" id="custom-design">
+<div class="flex-1">
+<h3 class="text-2xl font-bold mb-4">Custom Magnetic Solutions</h3>
+<p class="text-blue-100/80 mb-6 max-w-xl">Require a specific field profile or space constraint? Our engineering team specializes in custom magnets optimized for power, field intensity, and installation envelope.</p>
+<div class="flex flex-wrap gap-4">
+<span class="bg-white/10 px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest hover:bg-white/20 transition-colors cursor-default">Space Optimized</span>
+<span class="bg-white/10 px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest hover:bg-white/20 transition-colors cursor-default">High Power Density</span>
+<span class="bg-white/10 px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest hover:bg-white/20 transition-colors cursor-default">Cryogenic Compatible</span>
+</div>
+</div>
+<button class="bg-white text-primary px-8 py-4 rounded font-bold uppercase tracking-widest text-sm hover:bg-blue-50 transition-all hover:scale-105 active:scale-95 whitespace-nowrap">Get Custom Design</button>
+</div>
+</div>
+<!-- Category: Coil Systems -->
+<div class="scroll-mt-28 reveal-on-scroll delay-1" id="coil-systems">
+<div class="flex items-baseline gap-4 mb-8 border-b border-outline-variant pb-4">
+<h2 class="text-3xl font-bold text-primary">Coil Systems</h2>
+<span class="text-outline text-sm font-mono uppercase">Category // CS-Series</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Helmholtz -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 rounded-lg p-8 gmw-shadow hover-lift group">
+<div class="h-48 bg-surface-container-low rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Helmholtz coil system for uniform fields" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTJyG_77bKz8hqBReu1UYYZKFVRP3Er45q2UFKpvIC_S9scodgirtUOBXteTVjJwXbM0CbPizVvLDDU24rqRIP7sAyu1Ajk_zXbc2N5cRR7fwi3cGvKgMj9k5hF9xItIs1qcUjzu3SsCpBNrWZ8SYj4CC13rpi2xiDAnkzlefLETuC-F1xXBfusU-eMMvUlRBWKs5vIL89hBmel5yT5sUtx-884Vdq2MSUOiOTsFwd1sxFKUFosG0BiRpv8BBkOjBuBbckfokdv5EC"/>
+</div>
+<h4 class="text-xl font-bold text-primary mb-2">Helmholtz Coils</h4>
+<p class="text-sm text-secondary mb-4 leading-relaxed">Engineered for ultra-high uniformity. Ideal for sensor calibration, magnetic shielding testing, and scientific research requiring a volume of constant magnetic field.</p>
+<ul class="text-xs font-mono text-outline space-y-1 mb-6">
+<li class="spec-row transition-colors px-1 rounded">• Uniformity: &lt; 0.1% volume-wide</li>
+<li class="spec-row transition-colors px-1 rounded">• Applications: Calibration &amp; Metrology</li>
+</ul>
+<button class="w-full py-2.5 bg-primary text-on-primary rounded text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-all">Configure System</button>
+</div>
+<!-- Gradient -->
+<div class="bg-surface-container-lowest border border-outline-variant/10 rounded-lg p-8 gmw-shadow hover-lift group">
+<div class="h-48 bg-surface-container-low rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Gradient coil for MRI applications" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAvQjTV2R5cwnCgXnqZAojTMcGcNWiXOiO7q64kiSArKaBIIOoDAm3EtPIc1-gVmir5S6alyrKk3P86DPW7oMW3ZUWjdduDrkL5b1JCNNzXU2hV0jUh9HS5aA7h6aW2lErkMd_TWQtdstKI6ZAWyWSpYBcWuc-BxhLaZpAhmheuXJ6s3tE1BlvGV507ASFYJ-PwTIvP76QGymDvQYS7NG7NScUx-TXSCiQbAEt7sDvarb51pwSq56rrsoQtjzUBCcmyjpyrrdCURm0"/>
+</div>
+<h4 class="text-xl font-bold text-primary mb-2">Gradient Coils</h4>
+<p class="text-sm text-secondary mb-4 leading-relaxed">Precision controlled field variation systems. Designed for MRI applications, material science, and high-resolution imaging research.</p>
+<ul class="text-xs font-mono text-outline space-y-1 mb-6">
+<li class="spec-row transition-colors px-1 rounded">• Controlled field variation: High Precision</li>
+<li class="spec-row transition-colors px-1 rounded">• Switching Speed: Optimized for Imaging</li>
+</ul>
+<button class="w-full py-2.5 bg-primary text-on-primary rounded text-xs font-bold uppercase tracking-wider hover:opacity-90 transition-all">Configure System</button>
+</div>
+</div>
+</div>
+<!-- Category: Industrial Systems -->
+<div class="scroll-mt-28 reveal-on-scroll" id="industrial-systems">
+<div class="flex items-baseline gap-4 mb-8 border-b border-outline-variant pb-4">
+<h2 class="text-3xl font-bold text-primary">Industrial Systems</h2>
+<span class="text-outline text-sm font-mono uppercase">Category // IS-Series</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- EMS -->
+<div class="flex flex-col md:flex-row gap-6 bg-surface-container-lowest border border-outline-variant/10 p-6 rounded-lg gmw-shadow hover-lift group">
+<div class="w-full md:w-32 h-32 bg-primary flex items-center justify-center rounded shrink-0 transition-colors group-hover:bg-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-4xl text-white transition-transform group-hover:scale-110">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-primary mb-2">Electromagnetic Stirrers (EMS)</h4>
+<p class="text-sm text-secondary mb-4">Advanced stirrers specifically designed for continuous casting of aluminum and steel. Significantly improves metallurgical quality.</p>
+<button class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all group/btn">
+                                Download Aluminum Catalog 
+                                <span class="material-symbols-outlined text-sm transition-transform group-hover/btn:translate-y-0.5">download</span>
+</button>
+</div>
+</div>
+<!-- Lifting Magnets -->
+<div class="flex flex-col md:flex-row gap-6 bg-surface-container-lowest border border-outline-variant/10 p-6 rounded-lg gmw-shadow hover-lift group">
+<div class="w-full md:w-32 h-32 bg-surface-container-high flex items-center justify-center rounded shrink-0 transition-colors group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-4xl text-primary transition-transform group-hover:scale-110">settings_input_component</span>
+</div>
+<div>
+<h4 class="text-lg font-bold text-primary mb-2">Lifting Magnets</h4>
+<p class="text-sm text-secondary mb-4">Heavy-duty material handling solutions for industrial yards and steel mills. Engineered for safe lifting of plates and billets.</p>
+<button class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all group/btn">
+                                Request Lift Safety Specs 
+                                <span class="material-symbols-outlined text-sm transition-transform group-hover/btn:scale-110">policy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quote Form Section -->
+<div class="bg-surface-container-low p-12 rounded-xl reveal-on-scroll" id="quote-form">
+<div class="max-w-2xl mx-auto">
+<div class="text-center mb-10">
+<h2 class="text-3xl font-bold text-primary mb-2">Technical Specification Request</h2>
+<p class="text-secondary text-sm">Submit your magnetic requirements for a formal engineering quote.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-1">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Product Category</label>
+<select class="w-full bg-white border border-outline-variant rounded-md px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 outline-none transition-shadow">
+<option>Select Solution...</option>
+<option>Dipole Magnet</option>
+<option>Quadrupole Magnet</option>
+<option>Helmholtz Coil System</option>
+<option>Industrial Stirrer</option>
+<option>Custom Magnet Design</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Target Field (Tesla/Gauss)</label>
+<input class="w-full bg-white border border-outline-variant rounded-md px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 outline-none transition-shadow" placeholder="e.g. 1.5 Tesla" type="text"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-[10px] font-bold text-outline uppercase tracking-widest">Technical Requirements</label>
+<textarea class="w-full bg-white border border-outline-variant rounded-md px-4 py-2.5 text-sm focus:ring-2 focus:ring-primary/20 outline-none transition-shadow" placeholder="Describe your application gap, uniformity requirements, or cooling constraints..." rows="4"></textarea>
+</div>
+<div class="flex justify-center">
+<button class="bg-primary text-on-primary px-10 py-3 rounded font-bold uppercase tracking-widest text-sm hover:opacity-90 transition-all hover:scale-105 active:scale-95">Submit Quote Request</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-16 px-8">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-4">
+<div class="font-['Space_Grotesk'] font-black text-primary text-lg uppercase tracking-tight">D &amp; S ELECTRIC WORKS</div>
+<p class="text-xs text-outline leading-relaxed">ISO 9001 Certified Engineering Firm. Global leaders in custom magnetic systems and high-precision electromagnetic solutions since 1984.</p>
+<p class="text-[10px] text-outline uppercase tracking-widest">© 2024 D &amp; S Electric Works</p>
+</div>
+<div>
+<h5 class="text-xs uppercase tracking-widest text-primary font-bold mb-6">Solutions</h5>
+<ul class="space-y-3 text-xs text-secondary">
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Dipole Magnets</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Quadrupole Magnets</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Helmholtz Systems</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Industrial EMS</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-xs uppercase tracking-widest text-primary font-bold mb-6">Engineering</h5>
+<ul class="space-y-3 text-xs text-secondary">
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Custom Design</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Technical Papers</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Field Mapping</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Consultation</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-xs uppercase tracking-widest text-primary font-bold mb-6">Connect</h5>
+<ul class="space-y-3 text-xs text-secondary">
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Global Sales</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors inline-block hover:translate-x-1" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        // Intersection Observer for scroll reveal
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.classList.add('reveal-on-scroll');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+    </script>
+</body></html>
